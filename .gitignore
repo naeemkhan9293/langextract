@@ -25,7 +25,6 @@ dist/
 eggs/
 
 # Virtual Environments
-.env
 .venv
 env/
 venv/
@@ -48,7 +47,6 @@ docs/_build/
 
 # IDE / Editor specific
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -100,8 +98,6 @@ logs/
 *.pem
 *.crt
 *.csr
-.env.local
-.env.production
 .env.*.local
 secrets/
 credentials/
@@ -173,3 +169,4 @@ benchmarks/benchmark_results
 benchmark_results/**/*.json
 benchmark_results/**/*.jsonl
 benchmark_results/**/*.html
+config.bat

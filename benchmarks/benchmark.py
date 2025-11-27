@@ -36,6 +36,9 @@ Requirements:
   - Results saved to benchmark_results/
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 from datetime import datetime
 import json
